@@ -1,6 +1,6 @@
 # OmarFM Island
 
-La Dynamic Island per il tuo Mac. Vive intorno alla fotocamera e, se il tuo Mac non ha il notch, se la disegna da sola.
+La Dynamic Island per il tuo Mac. Vive intorno alla fotocamera e, se il tuo Mac non ha il notch, se la disegna da sola. Funziona anche sui monitor esterni.
 
 ![OmarFM Island](island.png)
 
@@ -9,7 +9,8 @@ La Dynamic Island per il tuo Mac. Vive intorno alla fotocamera e, se il tuo Mac 
 ## Cosa fa
 
 - **Musica:** copertina, avanzamento e comandi per Spotify e Musica
-- **File:** trascinali in alto e restano a portata di mano, con AirDrop
+- **Le tue playlist:** i Brani preferiti e tutta la tua libreria di Spotify, accanto alla musica: scorri e scegli
+- **File:** trascinali sull'isola e restano a portata di mano, oppure lasciali su AirDrop
 - **Appunti e note:** ritrovi quello che copi e scrivi al volo
 - **Timer:** conto alla rovescia, pomodoro e cronometro
 - **Calendario e promemoria:** i tuoi impegni a colpo d'occhio
@@ -19,6 +20,16 @@ La Dynamic Island per il tuo Mac. Vive intorno alla fotocamera e, se il tuo Mac 
 
 Scegli tu quali categorie accendere, e quanto grande la vuoi.
 
+## Con un monitor esterno
+
+L'isola va sullo schermo dove stai lavorando: basta portare lì il mouse. Sul monitor, che non ha il notch, la disegna lei: **attaccata** al bordo come sul Mac, oppure **sospesa** come su iPhone.
+
+Ogni schermo ha la sua forma e la sua grandezza, anche da chiusa: le regoli in **Impostazioni > Aspetto**, scegliendo lo schermo in alto.
+
+## La prima volta
+
+Una breve presentazione ti chiede il nome, guarda il tuo Mac e i monitor collegati, e ti fa scegliere cosa mettere nell'isola. Alla fine c'è un tutorial animato di un minuto, che puoi saltare e rivedere quando vuoi da **Impostazioni > Guida**.
+
 ## Installazione
 
 1. Apri il file scaricato e trascina **OmarFM Island** su **Applicazioni**.
@@ -27,11 +38,11 @@ Scegli tu quali categorie accendere, e quanto grande la vuoi.
 
 ## Aggiornamenti
 
-Ti avvisa l'isola: tocca l'avviso e premi **Aggiorna**. Ogni aggiornamento è firmato, e l'app rifiuta quelli non autentici.
+Ti avvisa l'isola: tocca l'avviso e premi **Aggiorna**, oppure premi **Cerca** in **Impostazioni > Informazioni**. Ogni aggiornamento è firmato, e l'app rifiuta quelli non autentici.
 
 ## Privacy
 
-Note, appunti, foto e impostazioni restano sul tuo Mac. L'app va su internet solo per la copertina dei brani e per cercare aggiornamenti.
+Note, appunti, foto e impostazioni restano sul tuo Mac. L'app va su internet solo per la copertina dei brani, per il nome e la copertina delle tue playlist (dalla pagina pubblica di Spotify, senza accedere al tuo account) e per cercare aggiornamenti.
 
 ---
 
